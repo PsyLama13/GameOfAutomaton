@@ -1,0 +1,13 @@
+Rule: 30, Width: 3
+
+Gen   0: .X.
+Gen   1: XXX
+Gen   2: X..
+Gen   3: XX.
+Gen   4: X.X
+Gen   5: X.X
+Gen   6: X.X
+Gen   7: X.X
+Gen   8: X.X
+Gen   9: X.X
+Gen  10: X.X
